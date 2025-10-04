@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tesla Price Tracker Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Configuration</h1>
+      <section>
+        <h2>Polling</h2>
+        <label>
+          Check interval (minutes)
+          <input type="number" id="interval" min="1" step="1" />
+        </label>
+      </section>
+      <section>
+        <h2>Region</h2>
+        <div class="grid">
+          <label>Market <input type="text" id="market" /></label>
+          <label>Language <input type="text" id="language" /></label>
+          <label>Super region <input type="text" id="superRegion" /></label>
+          <label>Region/state <input type="text" id="region" /></label>
+          <label>ZIP / Postal code <input type="text" id="zip" /></label>
+          <label>Search range (miles) <input type="number" id="range" min="0" /></label>
+          <label>Latitude <input type="number" id="lat" step="0.0001" /></label>
+          <label>Longitude <input type="number" id="lng" step="0.0001" /></label>
+        </div>
+      </section>
+      <section>
+        <h2>Models</h2>
+        <ul id="models"></ul>
+        <button id="add-model">Add custom model</button>
+      </section>
+      <section>
+        <h2>Notifications</h2>
+        <label>
+          <input type="checkbox" id="notifyPrice" /> Notify on price changes
+        </label>
+        <label>
+          <input type="checkbox" id="notifyVariants" /> Notify on new variants
+        </label>
+      </section>
+      <section class="actions">
+        <button id="save">Save</button>
+        <span id="status" role="status"></span>
+      </section>
+      <section>
+        <h2>Data Management</h2>
+        <button id="export">Export history</button>
+        <a id="download" hidden>Download</a>
+      </section>
+    </main>
+    <template id="model-item">
+      <li>
+        <input type="checkbox" class="enabled" />
+        <input type="text" class="code" placeholder="Code (e.g. m3)" />
+        <input type="text" class="label" placeholder="Display name" />
+        <button class="remove" title="Remove model">✕</button>
+      </li>
+    </template>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

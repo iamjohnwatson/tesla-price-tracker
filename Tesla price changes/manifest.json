@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Tesla Price Tracker",
+  "description": "Track Tesla vehicle price changes and new variant introductions directly from tesla.com.",
+  "version": "1.0.0",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://www.tesla.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tesla Price Tracker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "options_page": "options.html"
+}

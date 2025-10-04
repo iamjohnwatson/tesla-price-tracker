@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tesla Price Tracker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Tesla Price Tracker</h1>
+      <button id="refresh">Refresh</button>
+    </header>
+    <section id="status"></section>
+    <section id="content"></section>
+    <template id="model-template">
+      <article class="model">
+        <h2></h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Variant</th>
+              <th>Current Price</th>
+              <th>Last Change</th>
+              <th>Change</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </article>
+    </template>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
